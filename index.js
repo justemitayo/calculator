@@ -2,5 +2,12 @@ function addition(a, b) {
   return a+b
 }
 
-console.log(add(4,2))
+function subtraction(a, b) {
+  return a-b
+}
+
+
+console.log(addition(4,2))
+
+console.log(subtraction(4,2))
 
